@@ -1,1 +1,2 @@
+- [MySQL Notes](MySQL_notes)
 - [PHP Notes](PHP_notes)
