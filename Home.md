@@ -1,3 +1,3 @@
 # Open XDMoD Wiki
 
-- [Troubleshooting ETL](Troubleshooting ETL)
+- [Troubleshooting ETL](Troubleshooting_ETL)
