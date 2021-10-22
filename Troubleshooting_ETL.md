@@ -24,4 +24,4 @@ When the number of records hits a threshold, the files are loaded and the client
 
 ### Solution
 
-The ETL process attempts to adjust the value of `net_write_timeout` based on the number of destination files that it must write to, but if these errors persist try increasing the value of `net_write_timeout` in the mysql server configuration file (varies according to Linux distribution Centos/RedHat in `/etc/my.cnf.d/server.cnf` Debian/Ubuntu `/etc/mysql/my.cnf`).
+The ETL process attempts to adjust the value of `net_write_timeout` based on the number of destination files that it must write to, but if these errors persist try increasing the value of `net_write_timeout` in the mysql server configuration file. The location of the configuration file varies according to Linux distribution: Centos/RedHat use `/etc/my.cnf.d/server.cnf` and Debian/Ubuntu use `/etc/mysql/my.cnf`.
